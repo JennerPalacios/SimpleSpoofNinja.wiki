@@ -8,3 +8,9 @@ Available commands:
 `!check <user_id>`
 
 `!check server`
+
+Need invite codes to all the servers? join my server and request it
+
+https://discord.gg/2BGCV2K 
+
+spoofing server admins are deleting and banning people using the codes here so I've removed them; trying to stay as more ninja as possible :D 
