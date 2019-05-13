@@ -24,6 +24,7 @@ Here are a few screenshots of the interactions between the bot, spoofer, and adm
 ![Available Commands](https://raw.githubusercontent.com/JennerPalacios/SimpleSpoofNinja/master/screenshots/005.jpg)
 
 **Manually checking a person, in case they somehow bypassed the system (maybe the bot was down)**
+
 ![Available Commands](https://raw.githubusercontent.com/JennerPalacios/SimpleSpoofNinja/master/screenshots/006.jpg)
 
 **Using the feature instaKick onSpoofer**
@@ -39,6 +40,7 @@ Here are a few screenshots of the interactions between the bot, spoofer, and adm
 ![Available Commands](https://raw.githubusercontent.com/JennerPalacios/SimpleSpoofNinja/master/screenshots/011.jpg)
 
 **instaKick**
+
 ![Available Commands](https://raw.githubusercontent.com/JennerPalacios/SimpleSpoofNinja/master/screenshots/012.jpg)
 
 **Changing settings for !onSpoofer**
