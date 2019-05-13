@@ -1,10 +1,10 @@
 Welcome to the SimpleSpoofNinja wiki!
-Need invite codes to some known spoofing? Join my server and request them (there is a hefty verification process)
+Need invite codes to some known spoofing? Join my server and request them (there is a hefty **verification** process)
 
 https://discord.gg/fJvqFGP 
 
--Spoofing-server-admins are deleting and banning people using the codes here, so I've removed them; trying to stay more as ninja as possible!
--You can also see it in action in my server; there is no role restriction to most features so you can test out before you buy - I mean **install**!
+-Spoofing-server-admins are deleting and banning people using the codes here, so I've removed them; trying to stay more as **ninja** as possible!
+-You can also see it **in action in my server**; there is no role restriction to most features so you can test out before you buy - I mean **install**!
 
 Here are a few screenshots of the interactions between the bot, spoofer, and admin/mods(through commands).
 
